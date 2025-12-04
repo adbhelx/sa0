@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق وأجنحة برج السفينة السياحي</title>
+    <meta name="description" content="فندق وأجنحة برج السفينة السياحي - أفضل فندق في عدن">
+    <meta name="theme-color" content="#d97706">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        amber: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-gray-900">
+    
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 space-x-reverse">
+                    <img src="logo.png" alt="برج السفينة" class="w-14 h-14 object-contain" onerror="this.style.display='none'">
+                    <div class="text-right">
+                        <h1 class="text-xl font-bold text-white">برج السفينة</h1>
+                        <p class="text-xs text-amber-400">السياحي</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center space-x-8 space-x-reverse">
+                    <a href="#home" class="nav-link text-white hover:text-amber-400 transition-colors duration-300 font-medium relative group">
+                        الرئيسية
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-400 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#about" class="nav-link text-white hover:text-amber-400 transition-colors duration-300 font-medium relative group">
+                        من نحن
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-400 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#services" class="nav-link text-white hover:text-amber-400 transition-colors duration-300 font-medium relative group">
+                        الخدمات
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-400 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#rooms" class="nav-link text-white hover:text-amber-400 transition-colors duration-300 font-medium relative group">
+                        الغرف
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-400 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#gallery" class="nav-link text-white hover:text-amber-400 transition-colors duration-300 font-medium relative group">
+                        المعرض
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-400 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#news" class="nav-link text-white hover:text-amber-400 transition-colors duration-300 font-medium relative group">
+                        الأخبار
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-400 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                    <a href="#contact" class="nav-link text-white hover:text-amber-400 transition-colors duration-300 font-medium relative group">
+                        تواصل معنا
+                        <span class="absolute bottom-0 left-0 w-0 h-0.5 bg-amber-400 transition-all duration-300 group-hover:w-full"></span>
+                    </a>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="hidden lg:block">
+                    <button onclick="scrollToSection('#contact')" class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white px-6 py-2 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105">
+                        احجز الآن
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-white p-2 hover:bg-white/10 rounded-lg transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-slate-900/98 backdrop-blur-md border-t border-white/10">
+            <div class="container mx-auto px-4 py-4 space-y-3">
+                <a href="#home" class="mobile-nav-link block text-white hover:text-amber-400 transition-colors duration-300 py-2 px-4 rounded-lg hover:bg-white/5">الرئيسية</a>
+                <a href="#about" class="mobile-nav-link block text-white hover:text-amber-400 transition-colors duration-300 py-2 px-4 rounded-lg hover:bg-white/5">من نحن</a>
+                <a href="#services" class="mobile-nav-link block text-white hover:text-amber-400 transition-colors duration-300 py-2 px-4 rounded-lg hover:bg-white/5">الخدمات</a>
+                <a href="#rooms" class="mobile-nav-link block text-white hover:text-amber-400 transition-colors duration-300 py-2 px-4 rounded-lg hover:bg-white/5">الغرف</a>
+                <a href="#gallery" class="mobile-nav-link block text-white hover:text-amber-400 transition-colors duration-300 py-2 px-4 rounded-lg hover:bg-white/5">المعرض</a>
+                <a href="#news" class="mobile-nav-link block text-white hover:text-amber-400 transition-colors duration-300 py-2 px-4 rounded-lg hover:bg-white/5">الأخبار</a>
+                <a href="#contact" class="mobile-nav-link block text-white hover:text-amber-400 transition-colors duration-300 py-2 px-4 rounded-lg hover:bg-white/5">تواصل معنا</a>
+                <button onclick="scrollToSection('#contact')" class="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white py-3 rounded-lg shadow-lg">
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1723465308831-29da05e011f3')">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-900/80 via-slate-900/70 to-slate-900/90"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-10 container mx-auto px-4 pt-20 pb-16">
+            <div class="text-center max-w-5xl mx-auto">
+                <!-- Badge -->
+                <div class="inline-flex items-center px-4 py-2 bg-amber-500/20 backdrop-blur-sm border border-amber-400/30 rounded-full mb-8 animate-fade-in">
+                    <span class="text-amber-400 text-sm font-medium">✦ فندق وأجنحة برج السفينة السياحي ✦</span>
+                </div>
+
+                <!-- Main Heading -->
+                <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight animate-slide-up">
+                    حيث تلتقي الفخامة
+                    <br>
+                    <span class="bg-gradient-to-r from-amber-400 to-amber-600 bg-clip-text text-transparent">
+                        براحة عدنية أصيلة
+                    </span>
+                </h1>
+
+                <!-- Description -->
+                <p class="text-xl md:text-2xl text-gray-200 mb-12 max-w-3xl mx-auto leading-relaxed animate-slide-up" style="animation-delay: 0.2s">
+                    نضعكم في قلب العاصمة عدن مع تجربة ضيافة ملكية، أجنحة فاخرة، طيرمانات خاصة،
+                    وإنترنت Starlink بسرعة الضوء وخدمة لا تتوقف.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-20 animate-slide-up" style="animation-delay: 0.4s">
+                    <button onclick="scrollToSection('#contact')" class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white px-8 py-6 rounded-full text-lg shadow-2xl hover:shadow-amber-500/50 transition-all duration-300 transform hover:scale-105">
+                        احجز الآن
+                    </button>
+                    <button onclick="scrollToSection('#gallery')" class="border-2 border-white/30 text-white hover:bg-white/10 hover:border-white/50 px-8 py-6 rounded-full text-lg backdrop-blur-sm transition-all duration-300 transform hover:scale-105">
+                        استكشف الفندق
+                    </button>
+                </div>
+
+                <!-- Stats Cards -->
+                <div id="stats-container" class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto animate-slide-up" style="animation-delay: 0.6s">
+                    <!-- Stats will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <button onclick="scrollToSection('#about')" class="flex flex-col items-center text-white/60 hover:text-white transition-colors">
+                <span class="text-sm mb-2">اكتشف المزيد</span>
+                <i data-lucide="chevron-down" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-gradient-to-b from-slate-50 to-white">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Image Side -->
+                <div class="relative group">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-amber-400 to-amber-600 rounded-3xl opacity-20 group-hover:opacity-30 blur-xl transition-opacity"></div>
+                    <div class="relative overflow-hidden rounded-3xl shadow-2xl">
+                        <img id="about-image" src="" alt="برج السفينة السياحي" class="w-full h-[600px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent"></div>
+                    </div>
+                </div>
+
+                <!-- Content Side -->
+                <div class="space-y-8">
+                    <!-- Badge -->
+                    <div class="inline-flex items-center px-4 py-2 bg-amber-100 rounded-full">
+                        <span class="text-amber-600 text-sm font-semibold">من نحن</span>
+                    </div>
+
+                    <!-- Title -->
+                    <div>
+                        <h2 id="about-subtitle" class="text-4xl md:text-5xl font-bold text-slate-900 mb-4 leading-tight"></h2>
+                    </div>
+
+                    <!-- Description -->
+                    <div class="space-y-4 text-lg text-gray-600 leading-relaxed">
+                        <p id="about-description"></p>
+                        <p id="about-text"></p>
+                    </div>
+
+                    <!-- Highlights -->
+                    <div id="about-highlights" class="grid sm:grid-cols-2 gap-4 pt-6">
+                        <!-- Highlights will be inserted here -->
+                    </div>
+
+                    <!-- Additional Info Card -->
+                    <div class="bg-gradient-to-br from-amber-50 to-amber-100/50 rounded-2xl p-6 border border-amber-200">
+                        <p class="text-amber-900 font-medium leading-relaxed">
+                            افتتاحنا الأخير أضاف ثمانية خيارات سكنية جديدة تشمل الطيرمانة والأجنحة الخاصة لتجربة ملكية كاملة.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center px-4 py-2 bg-amber-100 rounded-full mb-6">
+                    <span class="text-amber-600 text-sm font-semibold">خدمات متميزة</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                    الخدمات والمرافق
+                </h2>
+                <p class="text-xl text-gray-600">
+                    كل ما تحتاجونه لإقامة مثالية
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div id="services-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Services will be inserted here -->
+            </div>
+
+            <!-- Bottom Features Banner -->
+            <div class="mt-16 bg-gradient-to-r from-slate-900 to-slate-800 rounded-3xl p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-r from-amber-500/10 to-transparent"></div>
+                <div class="relative z-10 grid md:grid-cols-3 gap-8 text-center">
+                    <div>
+                        <div class="text-4xl font-bold text-white mb-2">• أجنحة ملكية وعائلية</div>
+                        <p class="text-gray-300">تصميمات فاخرة لجميع المناسبات</p>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-white mb-2">• إنترنت Starlink فائق السرعة</div>
+                        <p class="text-gray-300">اتصال لا ينقطع بسرعة استثنائية</p>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-white mb-2">• طيرمانات واستراحات خاصة</div>
+                        <p class="text-gray-300">مجالس خاصة مطلة على البحر</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="py-24 bg-gradient-to-b from-white to-slate-50">
+        <div class="container mx-auto px-4">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center px-4 py-2 bg-amber-100 rounded-full mb-6">
+                    <span class="text-amber-600 text-sm font-semibold">أجنحة فاخرة</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                    الغرف والأجنحة
+                </h2>
+                <p class="text-xl text-gray-600">
+                    مساحات مصممة لكل مناسبة
+                </p>
+            </div>
+
+            <!-- Main Room Showcase -->
+            <div class="max-w-6xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <!-- Image Side -->
+                    <div class="relative group">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-amber-400 to-amber-600 rounded-3xl opacity-20 group-hover:opacity-30 blur-xl transition-opacity"></div>
+                        <div class="relative overflow-hidden rounded-3xl shadow-2xl">
+                            <img id="current-room-image" src="" alt="" class="w-full h-[500px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                            <div id="current-room-subtitle" class="absolute top-4 right-4 bg-amber-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg"></div>
+                        </div>
+
+                        <!-- Navigation Buttons -->
+                        <div class="absolute top-1/2 -translate-y-1/2 left-4 right-4 flex justify-between">
+                            <button onclick="prevRoom()" class="w-12 h-12 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-xl hover:shadow-2xl transition-all transform hover:scale-110">
+                                <i data-lucide="chevron-right" class="w-6 h-6 text-slate-900"></i>
+                            </button>
+                            <button onclick="nextRoom()" class="w-12 h-12 bg-white/90 hover:bg-white rounded-full flex items-center justify-center shadow-xl hover:shadow-2xl transition-all transform hover:scale-110">
+                                <i data-lucide="chevron-left" class="w-6 h-6 text-slate-900"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Content Side -->
+                    <div class="space-y-6">
+                        <div>
+                            <h3 id="current-room-title" class="text-4xl font-bold text-slate-900 mb-3"></h3>
+                            <p id="current-room-description" class="text-xl text-gray-600 leading-relaxed"></p>
+                        </div>
+
+                        <!-- Amenities -->
+                        <div id="current-room-amenities" class="grid grid-cols-2 gap-4">
+                            <!-- Amenities will be inserted here -->
+                        </div>
+
+                        <!-- CTA Button -->
+                        <button onclick="scrollToSection('#contact')" class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white px-8 py-6 rounded-xl text-lg shadow-xl hover:shadow-2xl transition-all transform hover:scale-105 w-full sm:w-auto">
+                            احجز هذا الجناح
+                        </button>
+
+                        <!-- Pagination Dots -->
+                        <div id="room-pagination" class="flex items-center justify-center space-x-2 space-x-reverse pt-4">
+                            <!-- Pagination dots will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Room Cards Grid -->
+            <div id="rooms-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+                <!-- Room cards will be inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center px-4 py-2 bg-amber-100 rounded-full mb-6">
+                    <span class="text-amber-600 text-sm font-semibold">معرض الصور</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                    معرض الفندق
+                </h2>
+                <p class="text-xl text-gray-600">
+                    لقطات من تفاصيلنا اليومية
+                </p>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div id="gallery-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Gallery items will be inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/95 backdrop-blur-sm flex items-center justify-center p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 left-6 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center transition-colors">
+            <i data-lucide="x" class="w-6 h-6 text-white"></i>
+        </button>
+        <div class="max-w-6xl w-full">
+            <img id="lightbox-image" src="" alt="" class="w-full h-auto rounded-2xl shadow-2xl">
+            <div class="text-center mt-6">
+                <h3 id="lightbox-title" class="text-white text-2xl font-bold"></h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="py-24 bg-gradient-to-b from-slate-50 to-white">
+        <div class="container mx-auto px-4">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center px-4 py-2 bg-amber-100 rounded-full mb-6">
+                    <span class="text-amber-600 text-sm font-semibold">آراء الضيوف</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                    ماذا يقول زوارنا
+                </h2>
+                <p class="text-xl text-gray-600">
+                    تجارب حقيقية من ضيوفنا الكرام
+                </p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div id="testimonials-container" class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Testimonials will be inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center px-4 py-2 bg-amber-100 rounded-full mb-6">
+                    <span class="text-amber-600 text-sm font-semibold">الأخبار</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                    أخبار وفعاليات
+                </h2>
+                <p class="text-xl text-gray-600">
+                    تابعوا آخر المستجدات من برج السفينة السياحي
+                </p>
+            </div>
+
+            <!-- News Grid -->
+            <div id="news-container" class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- News will be inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-gradient-to-b from-slate-50 to-white">
+        <div class="container mx-auto px-4">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center px-4 py-2 bg-amber-100 rounded-full mb-6">
+                    <span class="text-amber-600 text-sm font-semibold">تواصل معنا</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                    نسعد بخدمتكم
+                </h2>
+                <p class="text-xl text-gray-600">
+                    في أي وقت وعلى مدار الأسبوع
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+                <!-- Contact Info -->
+                <div class="space-y-8">
+                    <!-- Info Cards -->
+                    <div class="space-y-6">
+                        <div class="group bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-100 hover:border-amber-200">
+                            <div class="flex items-start space-x-4 space-x-reverse">
+                                <div class="w-14 h-14 bg-gradient-to-br from-amber-100 to-amber-200 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                                    <i data-lucide="map-pin" class="w-6 h-6 text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 mb-2">العنوان</h3>
+                                    <p id="contact-address" class="text-gray-600 leading-relaxed"></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="group bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-100 hover:border-amber-200">
+                            <div class="flex items-start space-x-4 space-x-reverse">
+                                <div class="w-14 h-14 bg-gradient-to-br from-amber-100 to-amber-200 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                                    <i data-lucide="phone" class="w-6 h-6 text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 mb-2">رقم الحجز</h3>
+                                    <a id="contact-phone" href="" class="text-amber-600 hover:text-amber-700 font-semibold text-lg" dir="ltr"></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="group bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border border-slate-100 hover:border-amber-200">
+                            <div class="flex items-start space-x-4 space-x-reverse">
+                                <div class="w-14 h-14 bg-gradient-to-br from-amber-100 to-amber-200 rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+                                    <i data-lucide="clock" class="w-6 h-6 text-amber-600"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-slate-900 mb-2">ساعات العمل</h3>
+                                    <p id="contact-hours" class="text-gray-600"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="rounded-2xl overflow-hidden shadow-xl">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.0!2d45.0187!3d12.7855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDQ3JzA3LjgiTiA0NcKwMDEnMDcuMyJF!5e0!3m2!1sar!2s!4v1234567890"
+                            width="100%"
+                            height="320"
+                            style="border: 0"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="موقع فندق برج السفينة"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl border border-slate-100">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label class="block text-slate-900 font-medium mb-2">الاسم الكامل</label>
+                            <input type="text" name="name" required class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-amber-400 focus:outline-none transition-colors" placeholder="أدخل اسمك">
+                        </div>
+
+                        <div>
+                            <label class="block text-slate-900 font-medium mb-2">البريد الإلكتروني</label>
+                            <input type="email" name="email" required class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-amber-400 focus:outline-none transition-colors" placeholder="example@email.com">
+                        </div>
+
+                        <div>
+                            <label class="block text-slate-900 font-medium mb-2">رقم الهاتف</label>
+                            <input type="tel" name="phone" required class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-amber-400 focus:outline-none transition-colors" placeholder="رقم التواصل">
+                        </div>
+
+                        <div>
+                            <label class="block text-slate-900 font-medium mb-2">الرسالة</label>
+                            <textarea name="message" required rows="5" class="w-full px-4 py-3 border-2 border-slate-200 rounded-xl focus:border-amber-400 focus:outline-none transition-colors resize-none" placeholder="اكتب رسالتك هنا..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white px-8 py-6 rounded-xl text-lg shadow-xl hover:shadow-2xl transition-all transform hover:scale-105 flex items-center justify-center space-x-2 space-x-reverse">
+                            <i data-lucide="send" class="w-5 h-5"></i>
+                            <span>إرسال الرسالة</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-slate-900 to-slate-950 text-white">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- About Section -->
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-3 space-x-reverse">
+                        <img src="logo.png" alt="برج السفينة" class="w-14 h-14 object-contain" onerror="this.style.display='none'">
+                        <div>
+                            <h3 class="text-xl font-bold">برج السفينة</h3>
+                            <p class="text-xs text-amber-400">السياحي</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        فندق وأجنحة فاخر في قلب عدن، يقدم تجربة ضيافة ملكية مع خدمات متميزة.
+                    </p>
+                    <!-- Social Links -->
+                    <div class="flex items-center space-x-4 space-x-reverse">
+                        <a href="#" class="w-10 h-10 bg-white/5 hover:bg-amber-500 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110">
+                            <i data-lucide="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 hover:bg-amber-500 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110">
+                            <i data-lucide="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 hover:bg-amber-500 rounded-lg flex items-center justify-center transition-all duration-300 hover:scale-110">
+                            <i data-lucide="twitter" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-amber-400">روابط سريعة</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-amber-400 transition-colors duration-300 flex items-center space-x-2 space-x-reverse group"><span class="w-1.5 h-1.5 bg-amber-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span><span>الرئيسية</span></a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-amber-400 transition-colors duration-300 flex items-center space-x-2 space-x-reverse group"><span class="w-1.5 h-1.5 bg-amber-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span><span>من نحن</span></a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-amber-400 transition-colors duration-300 flex items-center space-x-2 space-x-reverse group"><span class="w-1.5 h-1.5 bg-amber-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span><span>الخدمات</span></a></li>
+                        <li><a href="#rooms" class="text-gray-400 hover:text-amber-400 transition-colors duration-300 flex items-center space-x-2 space-x-reverse group"><span class="w-1.5 h-1.5 bg-amber-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span><span>الغرف</span></a></li>
+                        <li><a href="#gallery" class="text-gray-400 hover:text-amber-400 transition-colors duration-300 flex items-center space-x-2 space-x-reverse group"><span class="w-1.5 h-1.5 bg-amber-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span><span>المعرض</span></a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-amber-400 transition-colors duration-300 flex items-center space-x-2 space-x-reverse group"><span class="w-1.5 h-1.5 bg-amber-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity"></span><span>تواصل معنا</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-amber-400">معلومات التواصل</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3 space-x-reverse text-gray-400">
+                            <i data-lucide="phone" class="w-5 h-5 text-amber-400 flex-shrink-0 mt-1"></i>
+                            <a id="footer-phone" href="" class="hover:text-amber-400 transition-colors" dir="ltr"></a>
+                        </li>
+                        <li class="flex items-start space-x-3 space-x-reverse text-gray-400">
+                            <i data-lucide="mail" class="w-5 h-5 text-amber-400 flex-shrink-0 mt-1"></i>
+                            <a id="footer-email" href="" class="hover:text-amber-400 transition-colors"></a>
+                        </li>
+                        <li class="flex items-start space-x-3 space-x-reverse text-gray-400">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-amber-400 flex-shrink-0 mt-1"></i>
+                            <span id="footer-address" class="leading-relaxed"></span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-amber-400">اشترك في نشرتنا</h4>
+                    <p class="text-gray-400 mb-4">
+                        احصل على آخر العروض والأخبار
+                    </p>
+                    <div class="flex space-x-2 space-x-reverse">
+                        <input type="email" placeholder="بريدك الإلكتروني" class="flex-1 px-4 py-2 bg-white/5 border border-white/10 rounded-lg focus:outline-none focus:border-amber-400 transition-colors text-sm">
+                        <button class="px-6 py-2 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 rounded-lg transition-all duration-300 hover:scale-105 shadow-lg">
+                            إرسال
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="border-t border-white/10 pt-8">
+                <div class="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
+                    <p class="text-gray-400 text-sm">
+                        © <span id="current-year"></span> برج السفينة السياحي. جميع الحقوق محفوظة.
+                    </p>
+                    <div class="flex items-center space-x-6 space-x-reverse text-sm text-gray-400">
+                        <a href="#" class="hover:text-amber-400 transition-colors">سياسة الخصوصية</a>
+                        <a href="#" class="hover:text-amber-400 transition-colors">الشروط والأحكام</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="hidden fixed top-20 right-4 bg-white rounded-lg shadow-2xl p-4 z-50 border-r-4 border-green-500 animate-slide-in">
+        <div class="flex items-center space-x-3 space-x-reverse">
+            <i data-lucide="check-circle" class="w-6 h-6 text-green-500"></i>
+            <div>
+                <h4 class="font-bold text-slate-900">تم إرسال الرسالة بنجاح</h4>
+                <p class="text-sm text-gray-600">سنتواصل معكم في أقرب وقت ممكن</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data -->
+    <script src="data.js"></script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
